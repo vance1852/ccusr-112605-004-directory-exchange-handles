@@ -1,0 +1,75 @@
+{
+  "inventory": {
+    "volume": {
+      "name": "offices",
+      "physical_limit": 120,
+      "handle_ttl": 10
+    },
+    "roots": [
+      {
+        "id": "root",
+        "directory": true
+      }
+    ],
+    "entries": [
+      {
+        "parent": "root",
+        "name": "incoming",
+        "id": "d1",
+        "directory": true
+      },
+      {
+        "parent": "root",
+        "name": "checked",
+        "id": "d2",
+        "directory": true
+      },
+      {
+        "parent": "d1",
+        "name": "page",
+        "id": "i7",
+        "payload": "page-a"
+      },
+      {
+        "parent": "d2",
+        "name": "page",
+        "id": "i8",
+        "payload": "page-b"
+      },
+      {
+        "parent": "root",
+        "name": "desk-copy",
+        "id": "i7",
+        "payload": "page-a"
+      },
+      {
+        "parent": "d2",
+        "name": "other",
+        "id": "i9",
+        "payload": "large-old"
+      }
+    ]
+  },
+  "payloads": {
+    "page-a": {
+      "bytes": 31,
+      "sha256": "76af47c97dd00570ce9289c16588e2313e99ccfd8643c7bdecdef620cd0f201a"
+    },
+    "page-b": {
+      "bytes": 25,
+      "sha256": "1f13d59c2c4d0fb75ff9c8b436b7e696fe03f9881f0473d8adc7f02a11050a83"
+    },
+    "large-old": {
+      "bytes": 57,
+      "sha256": "e7000cac6bdc2ea556b1f3acd4dd7fd7aec77d476ced5f21492c8a7f8ae4c752"
+    },
+    "change": {
+      "bytes": 2,
+      "sha256": "0b0fa0b2280a09639e2059e56c8fa9328f4d76ab48e081dfdc80da7f0984f94e"
+    },
+    "new": {
+      "bytes": 48,
+      "sha256": "4739dcdbab0c377161c539af55d47c5c90c87807d0728aabe91697b66e29096c"
+    }
+  }
+}

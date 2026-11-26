@@ -1,0 +1,15 @@
+{"time": 1, "kind": "open", "client": "A", "handle": "h1", "path": "/incoming/page"}
+{"time": 2, "kind": "open", "client": "B", "handle": "h2", "path": "/checked"}
+{"time": 3, "kind": "open", "client": "C", "handle": "h3", "path": "/checked/other"}
+{"time": 4, "kind": "exchange", "txn": "switch", "left": "/incoming", "expect_left": "d1", "right": "/checked", "expect_right": "d2"}
+{"time": 5, "kind": "read", "handle": "h2", "relative": "page"}
+{"time": 6, "kind": "remove", "path": "/incoming/other", "expect": "i9", "transaction": "r1"}
+{"time": 7, "kind": "modify", "handle": "h1", "start": 12, "payload": "change"}
+{"time": 8, "kind": "create", "path": "/incoming/other", "inode": "i12", "payload": "new"}
+{"time": 9, "kind": "read", "handle": "h3"}
+{"time": 10, "kind": "disconnect", "client": "C"}
+{"time": 11, "kind": "restart"}
+{"time": 12, "kind": "resume", "handle": "h3", "client": "C"}
+{"time": 13, "kind": "erase_link", "path": "/desk-copy", "expect": "i7"}
+{"time": 14, "kind": "close", "handle": "h3"}
+{"time": 15, "kind": "create", "path": "/incoming/other", "inode": "i13", "payload": "new"}

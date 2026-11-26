@@ -1,0 +1,6 @@
+{"time": 1, "kind": "prepare", "txn": "stale", "path": "/incoming/page", "expect": "i7", "target": "/checked/page", "target_expect": "i8"}
+{"time": 2, "kind": "exchange", "txn": "race", "left": "/incoming", "expect_left": "d1", "right": "/checked", "expect_right": "d2"}
+{"time": 3, "kind": "commit", "txn": "stale"}
+{"time": 4, "kind": "prepare", "txn": "loop", "path": "/incoming", "expect": "d2", "target": "/incoming/loop", "target_expect": null}
+{"time": 5, "kind": "commit", "txn": "loop"}
+{"time": 6, "kind": "read", "path": "/desk-copy"}
